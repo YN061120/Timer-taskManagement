@@ -1,0 +1,124 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    background-color: antiquewhite;
+}
+
+.content {
+    margin-top: 10%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 30px;
+    padding: 0px;
+
+}
+
+.lables {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input {
+    border-radius: 10px;
+    text-decoration: none;
+    border: none;
+    background-color: antiquewhite;
+}
+
+input:active {
+    border: none;
+}
+
+/* new form-row layout: label on the left, input on the right */
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: 90%;
+    max-width: 720px;
+    margin: 10px 0;
+
+}
+
+.form-label {
+    flex: 0 0 180px;
+    /* fixed label width */
+    font-size: 1.2rem;
+    color: #1b2b3a;
+}
+
+.form-input {
+    flex: 1 1 auto;
+    /* take remaining space */
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    background: #fff;
+    font-size: 1rem;
+    transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border: none;
+    box-shadow: 0 6px 18px rgba(74, 144, 226, 0.12);
+}
+
+@media (max-width: 520px) {
+    .form-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-label {
+        flex: none;
+        margin-bottom: 6px;
+    }
+}
+
+#start {
+
+    color: black;
+    background-color: rgb(175, 117, 238);
+    border: none;
+    border-radius: 3px;
+    padding: 7px 15% 7px 15%;
+    transition: box-shadow 180ms ease, transform 180ms ease;
+    display: inline;
+}
+
+#start:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    transform: translateY(-3px);
+    font-weight: bolder;
+}
+
+
+#reset {
+    color: black;
+    background-color: rgb(175, 117, 238);
+    border: none;
+    border-radius: 3px;
+    padding: 7px 15% 7px 15%;
+    transition: box-shadow 180ms ease, transform 180ms ease;
+    display: inline;
+
+}
+
+#reset:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    transform: translateY(-3px);
+    font-weight: bolder;
+}
+
+/*                  the counte donw section                     */
+#countDown {
+    font-size: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.buttons{
+    width: 200px;
+}

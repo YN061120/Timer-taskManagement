@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Time Management System</title>
+        <link rel="stylesheet" href="./CSS/style.css">
+    </head>
+    <body>
+        <div class="content">
+            <div class="form-row">
+                <label for="sessionTime" class="form-label">Session time
+                    (minutes)</label>
+                <input class="form-input" type="number" id="sessionTime"
+                    name="sessionTime" min="1" placeholder="e.g. 25" required>
+            </div>
+
+            <div class="buttons">
+                <button id="start" onclick="starting()" style="display: inline;">Begin</button>
+                <button id="reset" style="display: inline;">Reset</button>
+            </div>
+            <div class="counter">
+                <p id="countDown"> 00:00</p>
+            </div>
+        </div>
+        <script src="./JS/script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,68 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: #fcfcfc;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    /* make the main container a flexbox and center its children */
+    display: flex;
+    align-items: center; /* vertical centering */
+    justify-content: center; /* horizontal centering */
+    
+}
+.elements{
+    display: flex;
+    margin-left: 9%;
+    margin-right: 9%;
+    flex-direction: column ;
+    justify-content: center;
+    align-items: center;
+    background-color: #00ffff3e;
+    padding: 15px;
+    border-radius: 15px;
+    /* subtle drop shadow */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: box-shadow 180ms ease, transform 180ms ease;
+}
+
+.elements:hover{
+    /* slightly stronger shadow and a tiny lift on hover */
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.18);
+    transform: translateY(-3px);
+}
+
+h1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 32px;
+    font-size: 3vh;
+    font-weight: bolder;
+    text-align: center;
+}
+
+.buttons{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.buttons a{
+    color: black;
+    background-color: rgb(175, 117, 238);
+    border:none;
+    border-radius: 3px;
+    padding: 7px 15% 7px 15%;
+    transition: box-shadow 180ms ease, transform 180ms ease;
+    text-decoration: none;
+}
+.buttons a:hover{
+
+   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    transform: translateY(-3px);
+    font-weight: bolder;
+}
